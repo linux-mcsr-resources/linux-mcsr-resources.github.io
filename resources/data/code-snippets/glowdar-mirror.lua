@@ -9,15 +9,15 @@ for i = 0, 3, 1 do
             depth = 3,
             color_key = { input = "#4de1ca", output = "#FFFFFF" }
         },
-        0, 0,
+        0, 0
     )
-        helpers.res_mirror( -- mob_spawner
+    helpers.res_mirror(     -- mob_spawner
         {
             src = { x = resolution.x - 93, y = resolution.y - 221 + 8 * i, w = 33, h = 9 },
             dst = { x = glowdar.x + glowdar.shadow, y = glowdar.y + glowdar.shadow, w = 33 * glowdar.size, h = 9 * glowdar.size },
             depth = 2,
             color_key = { input = "#4de1ca", output = "#000000" }
         },
-        0, 0,
+        0, 0
     )
 end
