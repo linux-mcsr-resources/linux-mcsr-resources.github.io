@@ -1,0 +1,8 @@
+{
+  "name": "waywall Pie Lock plugin",
+  "author": "Gore",
+  "link": "https://github.com/arjuncgore/ww_pie_lock",
+  "source": "https://github.com/arjuncgore/ww_pie_lock",
+  "description": "Plugin to set up pie lock modularly on any waywall config.",
+  "category": "waywall-tools"
+}
